@@ -1,0 +1,46 @@
+
+<html>
+<style>
+    .center {
+        margin-left: auto;
+        margin-right: auto;    
+    }
+    .txt_center {
+        text-align: center;
+    }
+    .txt_right {
+        text-align: right;
+    }
+    .txt_left {
+        text-align: left;
+    }
+    .heading_text_color {
+        color:blue;
+    }
+</style>
+<script>
+    function displayEmployeeTitles(displayTitles) {
+       document.getElementById("display_titles").innerHTML = displayTitles;
+    }
+</script>
+<body>
+    <div class="txt_right">
+        <a href='home'>Home</a>&nbsp;&nbsp;<a href='myprofile'>My Profile</a>&nbsp;&nbsp;<a href='logout'>logout</a>
+    </div>
+    <div class="txt_left">
+        Hello <lable id="display_username"></lable>
+    </div>
+
+    <h1 class="txt_center">My Titles</h1>
+    <div class="txt_left">
+        <form action="add_title">
+            <input type="submit" value="Add A Title">
+        </form>
+    </div>
+    <p id="display_titles" class="txt_center"></p>
+
+    <br />
+    <br />
+</body>
+</html><script>document.getElementById("display_username").innerHTML = 'lana';
+displayEmployeeTitles('<table class="center"><tr><td><b><p class="heading_text_color">Title Description</p></b></td><td><b><p class="heading_text_color" >Title Start Date</p></b></td></tr>'  + '<tr><td>Oracle Developer</td><td>' + '1999-07-30' + '</td></tr>' + '<tr><td>Systems Developer</td><td>' + '2000-05-12' + '</td></tr>' + '<tr><td>Senior Software Developer</td><td>' + '2005-04-12' + '</td></tr>'+ '</table>')</script>

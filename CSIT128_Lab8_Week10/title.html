@@ -1,0 +1,44 @@
+<html>
+<style>
+    .center {
+        margin-left: auto;
+        margin-right: auto;    
+    }
+    .txt_center {
+        text-align: center;
+    }
+    .txt_right {
+        text-align: right;
+    }
+    .txt_left {
+        text-align: left;
+    }
+    .heading_text_color {
+        color:blue;
+    }
+</style>
+<script>
+    function displayEmployeeTitles(displayTitles) {
+       document.getElementById("display_titles").innerHTML = displayTitles;
+    }
+</script>
+<body>
+    <div class="txt_right">
+        <a href='home'>Home</a>&nbsp;&nbsp;<a href='myprofile'>My Profile</a>&nbsp;&nbsp;<a href='logout'>logout</a>
+    </div>
+    <div class="txt_left">
+        Hello <lable id="display_username"></lable>
+    </div>
+
+    <h1 class="txt_center">My Titles</h1>
+    <div class="txt_left">
+        <form action="add_title">
+            <input type="submit" value="Add A Title">
+        </form>
+    </div>
+    <p id="display_titles" class="txt_center"></p>
+
+    <br />
+    <br />
+</body>
+</html>

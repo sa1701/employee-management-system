@@ -1,0 +1,17 @@
+CREATE TABLE `csit128_example`.`title` (
+  `title_id` INT NOT NULL AUTO_INCREMENT,
+  `title_desc` VARCHAR(45) NULL,
+  `title_start_date` DATE NULL,
+  `emp_id` INT NULL,
+  PRIMARY KEY (`title_id`),
+  INDEX `emp_id_idx` (`emp_id` ASC) VISIBLE,
+  CONSTRAINT `emp_id`
+    FOREIGN KEY (`emp_id`)
+    REFERENCES `csit128_example`.`employee` (`emp_id`)
+    ON DELETE NO ACTION
+    ON UPDATE NO ACTION);
+
+
+INSERT INTO `csit128_example`.`title` (`title_desc`,`title_start_date`,`emp_id`) values ('Oracle Developer','1999-07-31',4);
+INSERT INTO `csit128_example`.`title` (`title_desc`,`title_start_date`,`emp_id`) values ('Systems Developer','2000-05-13',4);
+INSERT INTO `csit128_example`.`title` (`title_desc`,`title_start_date`,`emp_id`) values ('Senior Software Developer','2005-04-13',4);

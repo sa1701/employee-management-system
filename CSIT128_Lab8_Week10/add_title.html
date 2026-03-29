@@ -1,0 +1,56 @@
+<html>
+<head>
+    <style>
+        .center {
+            margin-left: auto;
+            margin-right: auto;
+            width: 50%;
+        }
+        .record {
+            text-align: center;
+            color: blue;
+        }
+     </style>
+</head>
+<body>
+    <div style="text-align:right;">
+        <a href='home'>Home</a>&nbsp;&nbsp;<a href='myprofile'>My Profile</a>&nbsp;&nbsp;<a href='logout'>logout</a>
+    </div>
+    <div style="text-align:left;">
+        Hello <lable id="display_username"></lable>
+    </div>
+
+    <h1 style="text-align:center;">My Titles</h1>
+    <div style="text-align:left;">
+        <form action="title">
+            <input type="submit" value="Go Back To Titles">
+        </form>
+    </div>
+    <p id="record_added" class="record" ></p>
+    <form action="add_title_record" method="Get">
+        <table class="center">
+            <tr>
+                <td>
+                    <label id="title_id">Title Description:</label>
+                </td>
+                <td>
+                    <input type="text" id="title_desc" name="titleDesc" required>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label id="title_id">Title Start Date:</label>
+                </td>
+                <td>
+                    <input type="date" id="title_start_date" name="titleStartDate" required>
+                </td>
+            </tr>
+        </table>
+        <br />
+        <div style="text-align:center;">
+            <input type="submit" value="Add">
+        </div>
+    </form>        
+
+</body>
+</html>

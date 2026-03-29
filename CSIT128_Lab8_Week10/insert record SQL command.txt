@@ -1,0 +1,1 @@
+INSERT INTO `csit128_example`.`employee` (`emp_id`, `emp_f_name`, `emp_l_name`, `emp_email`, `emp_salary`, `emp_birthdate`, `emp_joining_date`, `emp_job_type`, `emp_gender`, `emp_username`, `emp_password`) VALUES ('4', 'Lana', 'Khaled', 'Lana@demomail.com', '1500', '2001-07-07', '2002-02-01', 'Part Time', 'F', 'lana', '123456');

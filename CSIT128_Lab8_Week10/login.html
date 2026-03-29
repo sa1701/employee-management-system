@@ -1,0 +1,33 @@
+<html>
+<head>
+    <style>
+        .center {
+            margin-left: auto;
+            margin-right: auto;
+            border: 1px solid black;
+        }
+        .errorMessage {
+            color:red;
+        }
+    </style>
+</head>
+<body>
+    <div style="text-align:center;">
+        <h1>Login Page</h1>
+        <p id="demo_error_message" class="errorMessage"></p>
+        <table class="center">
+            <tr>
+                <td>
+                    <form action="login" method="POST">
+                        <label for="username">Username:</label>
+                        <input type="text" id="username" name="username" required><br><br>
+                        <label for="password">Password:</label>
+                        <input type="password" id="password" name="password" required><br><br>
+                        <input type="submit" value="Submit">
+                    </form>
+                </td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>
